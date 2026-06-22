@@ -137,3 +137,7 @@ DE_RAG_GENERATION_MODEL=gpt-5.4-mini
 Then rerun ingest and ask.
 
 ## This can be integrated to the pipelines. When pipeline fails, send error message to RAG API to understand the next steps related to On call support
+## Use requests.post() inside a notebook task.
+## Use taskValues to pass failed check context between tasks.
+## Deploy the RAG API to a reachable HTTPS endpoint.
+## Write the answer back to Delta, Slack, Teams, or incident tooling.
